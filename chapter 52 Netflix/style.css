@@ -1,0 +1,237 @@
+*{
+    /* background-color: black; */
+    margin: 0;
+    color: white;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: black;
+}
+.main{
+    background-image: url(assets/bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    position: relative;
+}
+nav{
+    height: 70px;
+    padding: 5px;
+    display: flex;
+    max-width: 75vw;
+    margin: auto;
+    position: relative;
+    justify-content: space-between;
+    /* background-color: aqua; */
+    align-items: center;
+}
+.box{
+    background-color: black;
+    height: 100vh;
+    width: 100%;
+    opacity: 0.7;
+    position: absolute;
+    z-index: 10;
+    top: 0%;
+}
+.logo img{
+    height: 40px;
+    position: relative;
+    z-index: 20;
+}
+.btn{
+    position: relative;
+    z-index: 20;
+    display: flex;
+    gap: 10px;
+}
+.btn .English{
+    background-color: black;
+    color: white;
+    height: 30px;
+    width: 100px;
+    border-radius: 6px;
+    border: 1px solid white;
+    font-weight: 600;
+    font-size: 16px;
+}
+.btn .Signin{
+    background-color: red;
+    color: white;
+    height: 32px;
+    width: 75px;
+    border-radius: 6px;
+    font-weight: 650;
+    font-size: 14px;
+}
+.content{
+    color: white;
+    position: relative;
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 72vh;
+    max-width: 50vw;
+    margin: auto;
+    text-align: center;
+    row-gap: 25px;
+    padding-top: 70px;
+}
+.first{
+    font-weight: 900;
+    font-size: 55px;
+    /* text-align: center; */
+}
+.second{
+    font-weight: 700;
+    font-size: 20px;
+}
+.info input{
+    background-color:rgba(26, 25, 25, 0.674);
+    color: white;
+    height: 40px;
+    width: 350px;
+    border: 1px solid white;
+    font-size:medium;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px;
+    font-weight: 700;
+    border-radius: 5px;
+}
+.info .get{
+    background-color: red;
+    color: white;
+    height: 60px;
+    border: 1px solid white;
+    width: 200px;
+    margin-top: 5px;
+    font-size:25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 5px;
+    font-weight: 700;
+    border-radius: 5px;
+    padding-bottom:10px ;
+}
+.separation{
+    max-width: 80vw;
+    margin: auto;
+    padding: 15px;
+}
+.separation h2{
+    color: white;
+    margin-top: 15px;
+}
+.raje{
+    padding: 15px;
+    display: flex;
+    gap: 50px;
+    height: 50vh;
+    overflow-x:scroll;
+    scrollbar-width: none;
+    margin-top: 20px;
+}
+.raje img{
+    border-radius: 10px;
+}
+.hero{
+    color: white;
+    display: flex;
+    width: 80vw;
+    margin: auto;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+h2{
+    color: white;
+}
+.p{
+    width: 200px;
+    border-radius: 10px;
+    background-color: rgba(225, 0, 255, 0.057);
+    padding: 10px;
+    height: 300px;
+    font-size: large;
+}
+.more{
+    width: 80vw;
+    margin: auto;
+}
+.question{
+    color: white;
+    max-width: 80vw;
+    margin: auto;
+    margin-top: 25px;
+}
+.question h2{
+    padding: 20px;
+    padding-top: 50px;
+}
+.question .que{
+    /* border: 2px solid white; */
+    margin: 10px;
+    height: 80px;
+    background-color: rgba(128, 128, 128, 0.313);
+    font-size: 25px;
+    padding: 20px;
+    box-sizing: border-box;
+
+}
+.que:hover{
+    cursor: pointer;
+    background-color: rgba(128, 128, 128, 0.5);
+}
+.ashok{
+    text-align: center;
+}
+.pawar{
+    max-width: 80vw;
+    margin: auto;
+    margin-top: 50px;
+}
+.info2{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+.info2 input{
+    width: 550px;
+    margin-top: 5px;
+}
+p{
+    max-width: 80vw;
+    margin: auto;
+    margin-top: 60px;
+    margin-bottom: 40px;
+}
+.gridesh{
+    max-width: 80vw;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.pahila{
+    display: flex;
+    flex-direction: column;
+    text-decoration: underline;
+}
+span{
+    margin: 5px 0px;
+}
+.saen{
+    background-color: black;
+    color: white;
+    height: 30px;
+    width: 100px;
+    border-radius: 6px;
+    border: 1px solid white;
+    font-weight: 600;
+    font-size: 16px;
+    margin: 40px 0px;
+}
+.mainweb a{
+    color: blue;
+}
